@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Ñ and ñ Resources: Unicode, Spanish Writing & Digital Text | Enye CopyPaste</title>
+  <meta name="description" content="Explore reliable references for Ñ and ñ, including official Unicode character charts, Spanish language resources, and web internationalization guidance.">
+  <link rel="canonical" href="https://enyecopypaste.com/resources">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enye CopyPaste">
+  <meta property="og:title" content="Ñ and ñ Resources: Unicode, Spanish Writing & Digital Text | Enye CopyPaste">
+  <meta property="og:description" content="Explore reliable references for Ñ and ñ, including official Unicode character charts, Spanish language resources, and web internationalization guidance.">
+  <meta property="og:url" content="https://enyecopypaste.com/resources">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      width: 100%;
+      overflow-x: hidden;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+      background: #f6f8fb;
+      color: #172033;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    :root {
+      --blue: #0866d6;
+      --blue-dark: #0755b5;
+      --blue-light: #edf5ff;
+      --green: #16833f;
+      --text: #172033;
+      --muted: #5f6b7a;
+      --border: #e1e7ef;
+      --white: #ffffff;
+      --soft: #f6f8fb;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -60px;
+      z-index: 2000;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--blue);
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,.15);
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .editor-steps {
+      margin: 12px 0 4px 22px;
+      padding: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .editor-steps li {
+      padding-left: 4px;
+      margin: 4px 0;
+    }
+
+    @media (max-width: 600px) {
+      .editor-meta {
+        flex-direction: column;
+        gap: 3px;
+      }
+
+      .editor-buttons .copy-btn,
+      .editor-buttons .editor-clear {
+        flex: 1 1 100%;
+        min-height: 44px;
+      }
+    }
+
+    .editor-label {
+      display: block;
+      font-weight: 700;
+      margin: 18px 0 8px;
+    }
+
+    .enye-editor {
+      display: block;
+      width: 100%;
+      min-height: 116px;
+      resize: vertical;
+      padding: 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.55;
+    }
+
+    .enye-editor:focus {
+      outline: 3px solid rgba(8,102,214,.18);
+      border-color: var(--blue);
+    }
+
+    .editor-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .editor-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 15px;
+    }
+
+    .editor-clear {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 15px;
+      background: #fff;
+      color: var(--text);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .editor-note {
+      margin: 13px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(20,35,60,.05);
+    }
+
+    .header-inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      text-decoration: none;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -.4px;
+      white-space: nowrap;
+    }
+
+    .logo-main {
+      color: var(--blue);
+    }
+
+    .logo-dark {
+      color: #111827;
+    }
+
+    .logo-enye {
+      color: var(--green);
+      margin-left: 2px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #4e5969;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav a:hover,
+    .nav a:focus {
+      color: var(--blue);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--blue);
+      border-radius: 8px;
+      padding: 9px 13px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        right: 15px;
+        width: 205px;
+        padding: 15px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        box-shadow: 0 10px 28px rgba(0,0,0,.10);
+      }
+
+      .nav.show {
+        display: flex;
+      }
+
+      .nav a {
+        padding: 11px 10px;
+        border-bottom: 1px solid #f0f2f5;
+      }
+
+      .nav a:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      background:
+        linear-gradient(135deg, #0866d6 0%, #0756b8 100%);
+      color: #fff;
+      padding: 48px 20px 42px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      max-width: 850px;
+      margin: 0 auto 12px;
+      font-size: clamp(30px, 5vw, 46px);
+      line-height: 1.12;
+      letter-spacing: -.8px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 17px;
+      line-height: 1.7;
+      color: rgba(255,255,255,.93);
+    }
+
+    .hero-note {
+      margin-top: 17px;
+      font-size: 13px;
+      color: rgba(255,255,255,.82);
+    }
+
+    /* =========================
+       MAIN TOOL
+    ========================= */
+
+    .tool-wrap {
+      margin-top: -25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .tool-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 25px;
+      box-shadow: 0 12px 35px rgba(24,55,90,.10);
+      text-align: center;
+    }
+
+    .tool-label {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .characters {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      margin: 5px 0 22px;
+    }
+
+    .character {
+      font-size: 88px;
+      line-height: 1;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .character-divider {
+      width: 1px;
+      height: 65px;
+      background: var(--border);
+    }
+
+    .tool-subtitle {
+      max-width: 650px;
+      margin: 0 auto 22px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .copy-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .copy-btn {
+      border: 0;
+      border-radius: 9px;
+      padding: 13px 20px;
+      background: var(--blue);
+      color: #fff;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15px;
+      min-width: 155px;
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--blue-dark);
+      transform: translateY(-1px);
+    }
+
+    .copy-btn:active {
+      transform: translateY(0);
+    }
+
+    .copy-status {
+      min-height: 25px;
+      margin-top: 14px;
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      .tool-card {
+        padding: 25px 17px;
+      }
+
+      .character {
+        font-size: 72px;
+      }
+
+      .characters {
+        gap: 17px;
+      }
+
+      .copy-buttons {
+        flex-direction: column;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .copy-btn {
+        width: 100%;
+      }
+    }
+
+    /* =========================
+       SECTIONS / CARDS
+    ========================= */
+
+    .section {
+      margin-top: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 25px;
+      box-shadow: 0 3px 12px rgba(20,35,60,.045);
+    }
+
+    .section-heading {
+      margin-bottom: 10px;
+      color: var(--text);
+      font-size: 27px;
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: -.3px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 23px;
+      font-size: 15px;
+    }
+
+    .section-intro a {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    @media (max-width: 700px) {
+      .section-heading {
+        font-size: 23px;
+      }
+    }
+
+    /* =========================
+       CODE / CHARACTER INFO
+    ========================= */
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .info-box {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 20px;
+      background: #fbfcfe;
+    }
+
+    .info-box h3 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-top: 9px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      color: #354052;
+      font-weight: 600;
+    }
+
+    .small-copy {
+      border: 0;
+      background: var(--blue-light);
+      color: var(--blue);
+      padding: 7px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .small-copy:hover {
+      background: #dcecff;
+    }
+
+    @media (max-width: 700px) {
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================
+       DEVICE GUIDE
+    ========================= */
+
+    .device-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 15px;
+    }
+
+    .device-box {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 20px;
+      background: #fff;
+    }
+
+    .device-box h3 {
+      font-size: 18px;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+
+    .device-box p {
+      color: #526071;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .device-box strong {
+      color: #263246;
+    }
+
+    @media (max-width: 700px) {
+      .device-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================
+       GUIDES
+    ========================= */
+
+    .guide-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 16px;
+    }
+
+    .guide-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: #fff;
+      padding: 20px;
+    }
+
+    .guide-card h3 {
+      font-size: 18px;
+      line-height: 1.4;
+      margin-bottom: 9px;
+      color: var(--text);
+    }
+
+    .guide-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      flex-grow: 1;
+      margin-bottom: 17px;
+    }
+
+    .guide-link {
+      display: inline-block;
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .guide-link:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 850px) {
+      .guide-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================
+       HISTORY
+    ========================= */
+
+    .history p {
+      color: #526071;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    .history p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =========================
+       ENYE TEXT EDITOR
+    ========================= */
+
+    /* =========================
+       FAQ
+    ========================= */
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: 0;
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      padding: 17px 0;
+      border: 0;
+      background: transparent;
+      text-align: left;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      flex: 0 0 auto;
+      font-size: 17px;
+      transition: transform .2s ease;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 30px 17px 0;
+      color: #586577;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    /* =========================
+       FOUNDER
+    ========================= */
+
+    .founder {
+      text-align: center;
+    }
+
+    .founder-photo {
+      margin: 0 auto 12px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .founder-photo img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--blue);
+      display: block;
+    }
+
+    .founder h2 {
+      font-size: 20px;
+      margin-bottom: 2px;
+    }
+
+    .founder-role {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 13px;
+    }
+
+    .founder p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    /* =========================
+       FOOTER
+       (links now wrap on small screens instead of being cut off)
+    ========================= */
+
+    footer {
+      margin-top: 35px;
+      padding: 32px 10px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 16px;
+    }
+
+    .footer-links a {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-copy {
+      color: #8993a1;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    /* =========================
+       ACCESSIBILITY
+    ========================= */
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid rgba(8,102,214,.25);
+      outline-offset: 2px;
+    }
+
+    /* HOMEPAGE FINISH: clearer hierarchy, responsive layout and stronger tool focus */
+    .hero {
+      padding: 64px 20px 76px;
+      text-align: left;
+      background:
+        radial-gradient(circle at 82% 25%, rgba(255,255,255,.17), transparent 27%),
+        linear-gradient(125deg, #064da8 0%, #0866d6 58%, #1478e8 100%);
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr);
+      align-items: center;
+      gap: 36px;
+      max-width: 1040px;
+    }
+    .hero-copy { min-width: 0; }
+    .hero-kicker {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .hero h1 {
+      max-width: 690px;
+      margin: 0 0 16px;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -1.2px;
+    }
+    .hero h1 span { color: #d5f4ff; white-space: nowrap; }
+    .hero p {
+      max-width: 650px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 11px;
+      margin-top: 25px;
+    }
+    .hero-primary, .hero-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 11px 17px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .hero-primary { background: #fff; color: #0755b5; }
+    .hero-primary:hover { background: #eaf4ff; }
+    .hero-secondary { border: 1px solid rgba(255,255,255,.55); color: #fff; }
+    .hero-secondary:hover { background: rgba(255,255,255,.1); }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 18px;
+      margin-top: 20px;
+      color: rgba(255,255,255,.9);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .hero-art {
+      min-height: 245px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 17px;
+      border: 1px solid rgba(255,255,255,.24);
+      border-radius: 28px;
+      background: rgba(255,255,255,.1);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.18);
+    }
+    .hero-big, .hero-small {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 112px;
+      height: 132px;
+      border-radius: 20px;
+      background: #fff;
+      color: #0866d6;
+      font-size: 88px;
+      line-height: 1;
+      font-weight: 800;
+      box-shadow: 0 14px 32px rgba(0,25,70,.18);
+    }
+    .hero-small { color: #16833f; }
+    .hero-art-caption {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      color: rgba(255,255,255,.9);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .tool-wrap { margin-top: -32px; }
+    .tool-card { padding: 34px 28px; border-radius: 18px; }
+    .tool-label { color: var(--blue); letter-spacing: .9px; }
+    .copy-btn { min-height: 48px; }
+    .section { margin-top: 30px; scroll-margin-top: 90px; }
+    .card { padding: 32px; border-radius: 16px; }
+    .section-heading { font-size: clamp(23px, 3vw, 29px); }
+    .section-intro { max-width: 780px; line-height: 1.75; }
+    .info-box, .device-box, .guide-card {
+      border-radius: 13px;
+      transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+    }
+    .info-box:hover, .device-box:hover, .guide-card:hover {
+      border-color: #b9d5f7;
+      box-shadow: 0 8px 22px rgba(24,55,90,.07);
+      transform: translateY(-2px);
+    }
+    .guide-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .guide-card { min-height: 185px; }
+    .faq-question { font-size: 15px; }
+    .founder { background: linear-gradient(145deg,#fff,#f5f9ff); }
+    @media (max-width: 760px) {
+      .hero { padding: 46px 18px 64px; text-align: center; }
+      .hero-inner { grid-template-columns: 1fr; gap: 26px; }
+      .hero h1 { margin-left: auto; margin-right: auto; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .hero-actions, .hero-points { justify-content: center; }
+      .hero-art { min-height: 190px; max-width: 390px; width: 100%; margin: 0 auto; }
+      .hero-big, .hero-small { width: 82px; height: 94px; font-size: 64px; }
+      .card { padding: 24px 19px; }
+    }
+    @media (max-width: 430px) {
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-primary, .hero-secondary { width: 100%; }
+      .hero-points { gap: 7px 12px; font-size: 11px; }
+      .guide-list { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+
+  
+    .page-content { max-width: 900px; margin: 26px auto 0; }
+    .page-content .card { margin-bottom: 18px; }
+    .page-content h2 { margin: 0 0 12px; color: var(--text); font-size: 21px; line-height: 1.35; }
+    .page-content h3 { margin: 20px 0 8px; color: var(--text); font-size: 17px; }
+    .page-content p, .page-content li { color: #526071; font-size: 15px; line-height: 1.8; }
+    .page-content p { margin: 0 0 13px; }
+    .page-content ul { margin: 8px 0 16px 22px; }
+    .page-content li { margin: 6px 0; padding-left: 3px; }
+    .page-content a { color: var(--blue); font-weight: 700; text-decoration: none; }
+    .page-content a:hover { text-decoration: underline; }
+    .page-lead { font-size: 16px !important; color: #435166 !important; }
+    .page-kicker { display:inline-block; margin-bottom:10px; color:var(--blue); font-size:12px; font-weight:800; letter-spacing:.8px; text-transform:uppercase; }
+    .resource-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .resource-card { border:1px solid var(--border); border-radius:12px; padding:19px; background:#fbfcfe; }
+    .resource-card h3 { margin:0 0 7px; color:var(--blue); font-size:17px; }
+    .resource-card p { margin:0 0 12px; font-size:14px; }
+    .resource-card .resource-type { display:block; margin-bottom:7px; color:#758196; font-size:11px; font-weight:800; letter-spacing:.7px; text-transform:uppercase; }
+    .reference-table { width:100%; border-collapse:collapse; margin:14px 0 4px; }
+    .reference-table th,.reference-table td { padding:12px; border:1px solid var(--border); text-align:left; font-size:14px; }
+    .reference-table th { background:#f5f8fc; color:var(--text); }
+    .callout { margin-top:14px; padding:16px 18px; border:1px solid #cfe1f8; border-left:4px solid var(--blue); border-radius:9px; background:#f4f8ff; }
+    .callout p { margin:0; }
+    .page-hero { padding:42px 20px 48px; text-align:center; }
+    .page-hero h1 { max-width:850px; margin:0 auto 12px; font-size:clamp(30px,5vw,42px); line-height:1.15; letter-spacing:-.7px; }
+    .page-hero p { max-width:760px; margin:0 auto; font-size:16px; line-height:1.75; color:rgba(255,255,255,.93); }
+    @media(max-width:700px){ .resource-grid{grid-template-columns:1fr;} .reference-table th,.reference-table td{padding:9px;font-size:13px;} .page-content .card{padding:24px 19px;} }
+
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <div class="container">
+      <div class="header-inner">
+
+        <a class="logo" href="/" aria-label="Enye CopyPaste Home">
+          <span class="logo-main">Enye</span><span class="logo-dark">CopyPaste</span><span class="logo-enye">Ñ</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          onclick="toggleMobileMenu()"
+        >
+          Menu
+        </button>
+
+        <nav class="nav" id="navMenu" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/blog">Blog</a>
+          <a href="/about">About</a>
+          <a href="/resources">Resources</a>
+          <a href="/legal">Legal</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/contact">Contact</a>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="hero-kicker">ENYE COPYPASTE · RESOURCES</span>
+        <h1>Helpful Resources for Ñ, ñ and Digital Text</h1>
+        <p>A carefully selected collection of technical standards and language references for checking characters, Spanish spelling, and multilingual digital text.</p>
+      </div>
+    </section>
+    <div class="container page-content">
+      
+      <section class="card">
+        <span class="page-kicker">A practical reference library</span>
+        <h2>Start with the source that fits your question</h2>
+        <p class="page-lead">Ñ and ñ are used in real words, names and digital text. These references help with different parts of the subject: character encoding, Spanish spelling, editorial usage, and writing systems.</p>
+        <p>We have selected sources that serve a clear purpose rather than collecting unrelated links. For technical character details, start with Unicode. For spelling and language questions, consult the relevant language reference.</p>
+      </section>
+      <section class="card">
+        <h2>Character and digital-text references</h2>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <span class="resource-type">Technical standard · Primary source</span>
+            <h3>Unicode Consortium</h3>
+            <p>The official Unicode code chart identifies Ñ as U+00D1 and ñ as U+00F1. Use it when checking character names, code points, or how characters are represented in digital text.</p>
+            <a href="https://www.unicode.org/charts/PDF/U0080.pdf" target="_blank" rel="noopener noreferrer">Open the Latin-1 Supplement chart ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-type">Technical standard · Background</span>
+            <h3>Unicode: Latin script</h3>
+            <p>Read the Unicode Standard's overview of the Latin script and its character blocks. This is useful when you want context beyond a single character code.</p>
+            <a href="https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/" target="_blank" rel="noopener noreferrer">Read the Unicode Latin-script chapter ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-type">Web technology · Practical guide</span>
+            <h3>W3C Internationalization</h3>
+            <p>W3C's internationalization resources explain how websites and applications can support languages and scripts across different writing systems.</p>
+            <a href="https://www.w3.org/International/" target="_blank" rel="noopener noreferrer">Visit W3C Internationalization ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Spanish language and spelling references</h2>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <span class="resource-type">Language institution · Primary reference</span>
+            <h3>Real Academia Española (RAE)</h3>
+            <p>The RAE provides Spanish-language dictionaries and reference works. Consult its resources when checking spelling, word meanings, or questions about written Spanish.</p>
+            <a href="https://www.rae.es/" target="_blank" rel="noopener noreferrer">Visit the Real Academia Española ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-type">Editorial guidance · Spanish</span>
+            <h3>FundéuRAE</h3>
+            <p>FundéuRAE publishes clear recommendations about Spanish usage, spelling, grammar, and writing in the media and online. Its guidance can help with everyday editorial questions.</p>
+            <a href="https://www.fundeu.es/" target="_blank" rel="noopener noreferrer">Visit FundéuRAE ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Quick character reference</h2>
+        <p>The following details are useful when a form, editor, or developer asks for the character's Unicode value.</p>
+        <table class="reference-table">
+          <thead><tr><th>Character</th><th>Unicode name</th><th>Code point</th><th>Decimal</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Ñ</strong></td><td>Latin Capital Letter N With Tilde</td><td>U+00D1</td><td>209</td></tr>
+            <tr><td><strong>ñ</strong></td><td>Latin Small Letter N With Tilde</td><td>U+00F1</td><td>241</td></tr>
+          </tbody>
+        </table>
+        <div class="callout"><p><strong>Practical note:</strong> Unicode values identify the characters; they are not keyboard shortcuts. For device-specific typing instructions, use our <a href="/how-to-type-enye-keyboard-pc-mobile">Ñ keyboard guide</a> or <a href="/spanish-keyboard">Spanish keyboard</a>.</p></div>
+      </section>
+      <section class="card">
+        <h2>How to use these references</h2>
+        <ul>
+          <li>Use Unicode when you need a technical character name or code point.</li>
+          <li>Use the RAE for Spanish dictionary and spelling references.</li>
+          <li>Use FundéuRAE for practical editorial and usage recommendations.</li>
+          <li>Use W3C resources when the question concerns language support on websites or in digital products.</li>
+        </ul>
+        <p>These resources serve different purposes and should not be treated as interchangeable. A language reference answers language questions; a technical standard describes how characters are encoded.</p>
+      </section>
+      <section class="card">
+        <h2>About this collection</h2>
+        <p>We selected these links because they provide direct value to people who copy, type, publish, or handle Ñ and ñ in digital text. External sites are maintained by their respective organizations, so their pages and policies may change.</p>
+        <p>If you find a broken link or know of a reliable primary reference that belongs here, please let us know through the <a href="/contact">Contact page</a>.</p>
+        <p><a href="/">Return to the Enye CopyPaste tool</a> · <a href="/legal">Legal information</a></p>
+      </section>
+    </div>
+  </main>
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-links">
+
+        <a href="/">Home</a>
+
+        <a href="/blog">Blog</a>
+
+        <a href="/about">About</a>
+
+        <a href="/resources">Resources</a>
+
+        <a href="/legal">Legal</a>
+
+        <a href="/privacy">Privacy Policy</a>
+
+        <a href="/disclaimer">Disclaimer</a>
+
+        <a href="/terms">Terms &amp; Conditions</a>
+
+        <a href="/contact">Contact</a>
+
+      </div>
+
+      <div class="footer-copy">
+        <p>
+          © 2026 Enye CopyPaste. All rights reserved.
+        </p>
+
+        <p>
+          Free tool to copy Ñ and ñ and learn how to type the Enye letter.
+        </p>
+      </div>
+
+    </div>
+
+  </footer>
+  
+  <script>
+    function toggleMobileMenu() {
+      var menu=document.getElementById("navMenu");
+      var toggle=document.querySelector(".menu-toggle");
+      if(!menu||!toggle)return;
+      var open=menu.classList.toggle("show");
+      toggle.setAttribute("aria-expanded",String(open));
+      toggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+    }
+    document.querySelectorAll("#navMenu a").forEach(function(link){link.addEventListener("click",function(){
+      var menu=document.getElementById("navMenu"),toggle=document.querySelector(".menu-toggle");
+      if(menu&&toggle){menu.classList.remove("show");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation menu");}
+    });});
+    document.addEventListener("keydown",function(event){if(event.key==="Escape"){
+      var menu=document.getElementById("navMenu"),toggle=document.querySelector(".menu-toggle");
+      if(menu&&toggle&&menu.classList.contains("show")){menu.classList.remove("show");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation menu");toggle.focus();}
+    }});
+  </script>
+</body>
+</html>
